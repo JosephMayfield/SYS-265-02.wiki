@@ -13,6 +13,8 @@ In **Week 1**, we focused on setting up the foundation of our domain environment
 
 ## Assignment
 
+[Lab00 - Routing and Windows](https://github.com/JosephMayfield/SYS-265-02/wiki/Lab00-%E2%80%90-Routing-and-Windows)
+
 This week laid the groundwork for the course and helped us get familiar with managing servers in a domain-based network environment.
 
 ---
