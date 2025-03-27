@@ -20,3 +20,7 @@ This week laid the groundwork for the course and helped us get familiar with man
 ---
 
 Stay tuned for updates as we progress through the course!
+
+## Week 6 
+
+[Automation with Ansible](https://github.com/JosephMayfield/SYS-265-02/wiki/Automation-And-Ansible)
