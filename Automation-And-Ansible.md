@@ -12,6 +12,8 @@ Deliverable 2. Within your ssh login as a named sudo user, use sudo su - deploye
 
 Deliverable 3. Provide a screenshot similar to the one below, indicating a successful ansible installation:
 
+Stopped Halfway, could not figure out the rest, but will try to troubleshoot later, submitting for partial credit. 
+
 ![image 3](https://github.com/user-attachments/assets/870f3117-907b-4f99-aaa9-134becfa8df4)
 
 Deliverable 4.  Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot similar to the one below that shows passwordless authentication and then passwordless elevation to root on each system.
